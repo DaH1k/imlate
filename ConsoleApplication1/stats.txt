@@ -1,0 +1,9 @@
+Count: 3
+Sum: 164
+Average: 54.6667
+Min: 43
+Max: 67
+Even: 1
+Odd: 2
+Primes: 43 67 
+Divisible by 4: 
